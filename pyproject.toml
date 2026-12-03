@@ -3,6 +3,14 @@
 name = "survey-analytics-dashboard"
 version = "1.0.0"
 requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "plotly",
+    "gradio",
+    "statsmodels",
+    "fastapi"
+]
 
 [tool.vercel]
-entrypoint = "app.py"
+entrypoint = "app:app"
